@@ -1,310 +1,31 @@
 {
-  "total": 34,
+  "total": 3,
   "viewers": [
     {
       "username": "bunnyjitsu",
       "karma": 100.0,
-      "coins": 2870,
+      "coins": 1300,
       "isBanned": false,
       "platformIds": {
         "twitch": "29076526"
       }
     },
     {
-      "username": "starsundress",
-      "karma": 128.761139,
-      "coins": 20479,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "258580076"
-      }
-    },
-    {
-      "username": "dfaxf",
-      "karma": 151.1409,
-      "coins": 2704,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "927509089"
-      }
-    },
-    {
-      "username": "greenehexagon",
-      "karma": 100.0,
-      "coins": 13371,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "482931896"
-      }
-    },
-    {
-      "username": "puaro__",
-      "karma": 100.0,
-      "coins": 3920,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "611721302"
-      }
-    },
-    {
-      "username": "sirrom78",
-      "karma": 100.0,
-      "coins": 3999,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "213301160"
-      }
-    },
-    {
-      "username": "pixieish",
-      "karma": 100.0,
-      "coins": 13711,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "53662937"
-      }
-    },
-    {
-      "username": "r34p3rjr",
-      "karma": 100.0,
-      "coins": 5267,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "476708302"
-      }
-    },
-    {
-      "username": "jackolanter152",
-      "karma": 100.0,
-      "coins": 2180,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1211809227"
-      }
-    },
-    {
-      "username": "cloucat",
-      "karma": 100.0,
-      "coins": 2430,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "234886623"
-      }
-    },
-    {
-      "username": "cleftobismal",
-      "karma": 100.0,
-      "coins": 8652,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "181720451"
-      }
-    },
-    {
-      "username": "fishmcdonaldsman",
-      "karma": 100.0,
-      "coins": 2040,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1478019219"
-      }
-    },
-    {
-      "username": "tester4641",
-      "karma": 100.0,
-      "coins": 14948,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "732673738"
-      }
-    },
-    {
-      "username": "tangiabot",
-      "karma": 100.0,
-      "coins": 2700,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "853402143"
-      }
-    },
-    {
-      "username": "suvikaplnaq",
-      "karma": 100.0,
-      "coins": 5398,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "512788518"
-      }
-    },
-    {
-      "username": "alliana_the_starbard",
-      "karma": 100.0,
-      "coins": 2200,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1291919840"
-      }
-    },
-    {
-      "username": "krazy1618",
-      "karma": 100.0,
-      "coins": 2210,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "725561380"
-      }
-    },
-    {
-      "username": "9alexia6",
-      "karma": 100.0,
-      "coins": 2822,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "45803874"
-      }
-    },
-    {
-      "username": "sebastian101vt",
-      "karma": 100.0,
-      "coins": 2210,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1051245617"
-      }
-    },
-    {
-      "username": "factoreos",
-      "karma": 100.0,
-      "coins": 1770,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1291060434"
-      }
-    },
-    {
-      "username": "reaperlordd",
-      "karma": 100.0,
-      "coins": 2428,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "791749884"
-      }
-    },
-    {
-      "username": "nothingtheretuantuss",
-      "karma": 100.0,
-      "coins": 2697,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "955294080"
-      }
-    },
-    {
-      "username": "the_tea_drinker_trobos",
-      "karma": 100.0,
-      "coins": 1850,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1099209839"
-      }
-    },
-    {
-      "username": "oneandonlystormy",
-      "karma": 100.0,
-      "coins": 1320,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "601988651"
-      }
-    },
-    {
-      "username": "papa_gin",
-      "karma": 100.0,
-      "coins": 1613,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "480944782"
-      }
-    },
-    {
-      "username": "spacewizard369",
-      "karma": 100.0,
-      "coins": 1100,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1132252816"
-      }
-    },
-    {
-      "username": "rextheguardian",
-      "karma": 100.0,
-      "coins": 1040,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "79716454"
-      }
-    },
-    {
-      "username": "drakebailey420",
-      "karma": 100.0,
-      "coins": 1010,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "415111166"
-      }
-    },
-    {
-      "username": "anonymousgearhead",
-      "karma": 100.0,
-      "coins": 1310,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "93659335"
-      }
-    },
-    {
       "username": "sery_bot",
       "karma": 100.0,
-      "coins": 1108,
+      "coins": 100,
       "isBanned": false,
       "platformIds": {
         "twitch": "402337290"
       }
     },
     {
-      "username": "grativony",
+      "username": "starsundress",
       "karma": 100.0,
-      "coins": 710,
+      "coins": 100,
       "isBanned": false,
       "platformIds": {
-        "twitch": "1522855739"
-      }
-    },
-    {
-      "username": "unequivocally_ash",
-      "karma": 100.0,
-      "coins": 1096,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "480716819"
-      }
-    },
-    {
-      "username": "melonypopvt",
-      "karma": 100.0,
-      "coins": 920,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "1333975162"
-      }
-    },
-    {
-      "username": "galaxy_kittyx",
-      "karma": 100.0,
-      "coins": 260,
-      "isBanned": false,
-      "platformIds": {
-        "twitch": "793294894"
+        "twitch": "258580076"
       }
     }
   ]
