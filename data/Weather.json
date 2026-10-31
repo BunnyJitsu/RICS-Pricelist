@@ -370,5 +370,41 @@
     "ModSource": "Vanilla Races Expanded - Archon",
     "modactive": true,
     "Version": 1
+  },
+  "RE_RadioactiveFog": {
+    "DefName": "RE_RadioactiveFog",
+    "Label": "radioactive fog",
+    "Description": "A Fusion reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.\n\n<i><color=#66E0E4FF>Rim-Effect Renegade: Core</color></i>",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Rim-Effect Renegade: Core",
+    "modactive": true,
+    "Version": 1
+  },
+  "RER_ReaperLightningStorm": {
+    "DefName": "RER_ReaperLightningStorm",
+    "Label": "reaper lightning storm",
+    "Description": "An unnatural lightning storm caused by reaper activity. Strong, ominous electrical discharges will bombard the local area, causing huge fires.\n\n<i><color=#66E0E4FF>Rim-Effect Renegade: Asari and Reapers</color></i>",
+    "BaseCost": 300,
+    "KarmaType": "Bad",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Rim-Effect Renegade: Asari and Reapers",
+    "modactive": true,
+    "Version": 1
+  },
+  "Addie_BrimstoneSky": {
+    "DefName": "Addie_BrimstoneSky",
+    "Label": "Brimstone Sky",
+    "Description": "The sky burns with otherworldly fire.\n\n<i><color=#66E0E4FF>The Gilded Spiral - Brimstone Angels</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "The Gilded Spiral - Brimstone Angels",
+    "modactive": true,
+    "Version": 1
   }
 }
