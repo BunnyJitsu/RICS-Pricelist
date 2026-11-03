@@ -196,7 +196,7 @@
     "Label": "whiteout",
     "Description": "Heavy, chilling snow that severely reduces the accuracy of ranged weapons, extinguishes fire and slows people down.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
-    "KarmaType": "Neutral",
+    "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
@@ -208,7 +208,7 @@
     "Label": "swelter",
     "Description": "An unnatural, oppressive heat.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
-    "KarmaType": "Neutral",
+    "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
@@ -220,7 +220,7 @@
     "Label": "inferno",
     "Description": "A catastrophic, unnatural, oppressive heat.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
-    "KarmaType": "Neutral",
+    "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
@@ -232,7 +232,7 @@
     "Label": "psychic rain",
     "Description": "A seemingly supernatural rain that alters the very composition of time. Any person or creature not under a roof will age significantly faster.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 150,
-    "KarmaType": "Neutral",
+    "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
@@ -244,7 +244,7 @@
     "Label": "long night",
     "Description": "A catastrophic celestial eclipse that blankets the world in an endless, freezing twilight, forcing the world to adapt to artificial light and increased psychic sensitivity as nocturnal predators and subterranean threats emerge in the darkness.\n\n<i><color=#66E0E4FF>Vanilla Events Expanded</color></i>",
     "BaseCost": 175,
-    "KarmaType": "Neutral",
+    "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Vanilla Events Expanded",
@@ -347,6 +347,30 @@
     "modactive": true,
     "Version": 1
   },
+  "RE_RadioactiveFog": {
+    "DefName": "RE_RadioactiveFog",
+    "Label": "radioactive fog",
+    "Description": "A Fusion reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.\n\n<i><color=#66E0E4FF>Rim-Effect Renegade: Core</color></i>",
+    "BaseCost": 150,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "Rim-Effect Renegade: Core",
+    "modactive": true,
+    "Version": 1
+  },
+  "Addie_BrimstoneSky": {
+    "DefName": "Addie_BrimstoneSky",
+    "Label": "Brimstone Sky",
+    "Description": "The sky burns with otherworldly fire.\n\n<i><color=#66E0E4FF>The Gilded Spiral - Brimstone Angels</color></i>",
+    "BaseCost": 175,
+    "KarmaType": "Neutral",
+    "EventCap": 3,
+    "Enabled": false,
+    "ModSource": "The Gilded Spiral - Brimstone Angels",
+    "modactive": true,
+    "Version": 1
+  },
   "VPEH_Bloodstorm": {
     "DefName": "VPEH_Bloodstorm",
     "Label": "bloodstorm",
@@ -371,18 +395,6 @@
     "modactive": true,
     "Version": 1
   },
-  "RE_RadioactiveFog": {
-    "DefName": "RE_RadioactiveFog",
-    "Label": "radioactive fog",
-    "Description": "A Fusion reactor's meltdown has freed a cloud of radioactive material. This fog will hinder ranged attacks until it dissipates.\n\n<i><color=#66E0E4FF>Rim-Effect Renegade: Core</color></i>",
-    "BaseCost": 150,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "Rim-Effect Renegade: Core",
-    "modactive": true,
-    "Version": 1
-  },
   "RER_ReaperLightningStorm": {
     "DefName": "RER_ReaperLightningStorm",
     "Label": "reaper lightning storm",
@@ -392,18 +404,6 @@
     "EventCap": 3,
     "Enabled": false,
     "ModSource": "Rim-Effect Renegade: Asari and Reapers",
-    "modactive": true,
-    "Version": 1
-  },
-  "Addie_BrimstoneSky": {
-    "DefName": "Addie_BrimstoneSky",
-    "Label": "Brimstone Sky",
-    "Description": "The sky burns with otherworldly fire.\n\n<i><color=#66E0E4FF>The Gilded Spiral - Brimstone Angels</color></i>",
-    "BaseCost": 175,
-    "KarmaType": "Neutral",
-    "EventCap": 3,
-    "Enabled": false,
-    "ModSource": "The Gilded Spiral - Brimstone Angels",
     "modactive": true,
     "Version": 1
   }
