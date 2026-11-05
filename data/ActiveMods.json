@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-11-03T19:44:06.5499730Z",
-  "totalActiveMods": 345,
+  "exportedAt": "2026-11-05T00:59:44.9210774Z",
+  "totalActiveMods": 333,
   "mods": [
     {
       "author": "Nera",
@@ -159,12 +159,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Backwardborn Xenotype",
-      "steamId": "3819826833",
-      "version": "1.0.0"
-    },
-    {
       "author": "Sovereign,  Elseud",
       "name": "Beliar Xenotype",
       "steamId": "3237072670",
@@ -283,18 +277,6 @@
       "name": "Clean Textures",
       "steamId": "2865361569",
       "version": null
-    },
-    {
-      "author": "Cain",
-      "name": "Clockwork Folk - Android Wiring",
-      "steamId": "3820174776",
-      "version": "1.0.0"
-    },
-    {
-      "author": "Cain",
-      "name": "Clockwork Folk Xenotype",
-      "steamId": "3819827499",
-      "version": "1.0.0"
     },
     {
       "author": "PeteTimesSix",
@@ -429,12 +411,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Echoborn Xenotype",
-      "steamId": "3816072777",
-      "version": "1.1.0"
-    },
-    {
       "author": "Erin",
       "name": "Erin's Hairstyles - Redux",
       "steamId": "2361911135",
@@ -513,12 +489,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Geasbound Xenotype",
-      "steamId": "3819827851",
-      "version": "1.0.0"
-    },
-    {
       "author": "Sovereign",
       "name": "Geist Xenotype",
       "steamId": "3564732214",
@@ -585,12 +555,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Hiisi Xenotype",
-      "steamId": "3816069605",
-      "version": "1.1.0"
-    },
-    {
       "author": "Sovereign",
       "name": "Hozen Xenotype",
       "steamId": "3822149552",
@@ -607,12 +571,6 @@
       "name": "Ideology",
       "steamId": null,
       "version": null
-    },
-    {
-      "author": "Cain",
-      "name": "Imago Xenotype",
-      "steamId": "3816071711",
-      "version": "1.0.0"
     },
     {
       "author": "Cat",
@@ -877,12 +835,6 @@
       "name": "Range Finder",
       "steamId": "1332119637",
       "version": "2.6.1.0"
-    },
-    {
-      "author": "Seanggag",
-      "name": "Ratkin Xenotype",
-      "steamId": "3368691176",
-      "version": null
     },
     {
       "author": "Helixien,  Oracle of Thessia",
@@ -1221,12 +1173,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Tonttu Xenotype",
-      "steamId": "3819828414",
-      "version": "1.0.0"
-    },
-    {
       "author": "Superniquito",
       "name": "Trait and Backstory Icons",
       "steamId": "2873494547",
@@ -1251,12 +1197,6 @@
       "version": null
     },
     {
-      "author": "Cain",
-      "name": "Tuonela Xenotype",
-      "steamId": "3819828750",
-      "version": "1.0.0"
-    },
-    {
       "author": "jaeger972",
       "name": "Turret Performance Tweaks",
       "steamId": "3621644930",
@@ -1273,12 +1213,6 @@
       "name": "Unique Melee Weapons",
       "steamId": "3776637622",
       "version": "1.5.1"
-    },
-    {
-      "author": "Sam Hunt",
-      "name": "Unique Weapons Unbound",
-      "steamId": "3707263149",
-      "version": "1.7.2"
     },
     {
       "author": "_baseplate",
@@ -1765,12 +1699,6 @@
       "name": "Vanilla Quests Expanded - The Generator",
       "steamId": "3411401573",
       "version": null
-    },
-    {
-      "author": "Oskar Potocki,  Taranchuk,  ISOREX,  Sarg Bjornson",
-      "name": "Vanilla Races Expanded - Android",
-      "steamId": "2975771801",
-      "version": "1.1.0"
     },
     {
       "author": "Oskar Potocki,  Sarg Bjornson,  Taranchuk,  Reann Shepard,  xrushha",
