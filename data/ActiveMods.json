@@ -1,7 +1,19 @@
 {
-  "exportedAt": "2026-11-05T00:59:44.9210774Z",
-  "totalActiveMods": 333,
+  "exportedAt": "2026-12-01T20:13:40.5017828Z",
+  "totalActiveMods": 340,
   "mods": [
+    {
+      "author": "Veltaris",
+      "name": "[AV] Framework",
+      "steamId": "3237129936",
+      "version": "1.01.07"
+    },
+    {
+      "author": "Veltaris",
+      "name": "[AV] Kosmian Xenotype",
+      "steamId": "3774474578",
+      "version": "1.01.01"
+    },
     {
       "author": "Nera",
       "name": "[BT] SpawnThoseGenes!",
@@ -10,15 +22,15 @@
     },
     {
       "author": "Captolamia",
-      "name": "[CAP] RICS Personal Storage",
-      "steamId": "3790491147",
-      "version": "1.0.0"
+      "name": "[CAP] RICS Storyteller",
+      "steamId": "3794174734",
+      "version": "1.2.0"
     },
     {
       "author": "Captolamia",
       "name": "[CAP] Rimworld Interactive Chat Service",
       "steamId": "3603078790",
-      "version": "1.54.0"
+      "version": "1.57.0"
     },
     {
       "author": "Orion",
@@ -36,12 +48,6 @@
       "author": "Experiences",
       "name": "[Fork] Xenotype And Ideology Buttons TitleScreen",
       "steamId": "3524968515",
-      "version": null
-    },
-    {
-      "author": "FrozenSnowFox",
-      "name": "[FSF] Advanced Bionics Expansion",
-      "steamId": "2006925330",
       "version": null
     },
     {
@@ -75,15 +81,15 @@
       "version": null
     },
     {
-      "author": "seobongzu",
-      "name": "[sbz] Mini Band Node",
-      "steamId": "3646711814",
+      "author": "Chicken Plucker",
+      "name": "[RH2] Faction: V.O.I.D.",
+      "steamId": "2883208829",
       "version": null
     },
     {
-      "author": "XeoNovaDan",
-      "name": "[XND] Visible Pants",
-      "steamId": "2264108215",
+      "author": "seobongzu",
+      "name": "[sbz] Mini Band Node",
+      "steamId": "3646711814",
       "version": null
     },
     {
@@ -93,15 +99,15 @@
       "version": null
     },
     {
-      "author": "Soul, Phaneron, Bradson",
-      "name": "Adaptive Storage Framework",
-      "steamId": "3033901359",
-      "version": null
-    },
-    {
       "author": "Superniquito",
       "name": "All Ideoligions Are Fluid",
       "steamId": "2872901762",
+      "version": null
+    },
+    {
+      "author": "AobaKuma",
+      "name": "Amplified Mobility Platform",
+      "steamId": "3352895704",
       "version": null
     },
     {
@@ -129,10 +135,10 @@
       "version": null
     },
     {
-      "author": "Neronix17",
-      "name": "Asimov",
-      "steamId": "3096481956",
-      "version": null
+      "author": "AobaKuma, Prototype-Alpha, Cephalopod, Liquid, HBD, PolandBall",
+      "name": "Ascension Megacorp",
+      "steamId": "3678583415",
+      "version": "1.0.20"
     },
     {
       "author": "Halituis Amaricanus",
@@ -165,10 +171,10 @@
       "version": null
     },
     {
-      "author": "GroovyTaco",
+      "author": "Groovy",
       "name": "Belt Extractors - VFE Factory Patch",
       "steamId": "3694555789",
-      "version": null
+      "version": "1.1"
     },
     {
       "author": "NetzachSloth, Toby",
@@ -195,16 +201,10 @@
       "version": null
     },
     {
-      "author": "RedMattis",
-      "name": "Better Gene Inheritance",
-      "steamId": "3046776238",
-      "version": null
-    },
-    {
       "author": "Sam Hunt",
       "name": "Better Traders Guild",
       "steamId": "3684587591",
-      "version": "1.3.3"
+      "version": "1.3.5"
     },
     {
       "author": "Axolki",
@@ -249,12 +249,6 @@
       "version": "1.0.2"
     },
     {
-      "author": "Syrus",
-      "name": "Caravan Mood Buff",
-      "steamId": "2680751877",
-      "version": null
-    },
-    {
       "author": "TheCatLover366",
       "name": "Cat's Boots and Gloves",
       "steamId": "3552813398",
@@ -267,6 +261,12 @@
       "version": null
     },
     {
+      "author": "BreadMo AOBA",
+      "name": "Cinders of the Embergarden",
+      "steamId": "3421959154",
+      "version": null
+    },
+    {
       "author": "Leo39994",
       "name": "Clean Research Sort",
       "steamId": "3566639513",
@@ -276,12 +276,6 @@
       "author": "Ren7z",
       "name": "Clean Textures",
       "steamId": "2865361569",
-      "version": null
-    },
-    {
-      "author": "PeteTimesSix",
-      "name": "Compact Hediffs",
-      "steamId": "2031734067",
       "version": null
     },
     {
@@ -306,6 +300,12 @@
       "author": "Chris",
       "name": "Cuter Biotech Cat/Dog Ear Replacer",
       "steamId": "2878864038",
+      "version": null
+    },
+    {
+      "author": "senseless fearful",
+      "name": "Cyber Implants",
+      "steamId": "3835266017",
       "version": null
     },
     {
@@ -381,18 +381,6 @@
       "version": null
     },
     {
-      "author": "Dragonmaster Cale",
-      "name": "Dragonmaster Cale's RimWorld Music",
-      "steamId": "3475381382",
-      "version": null
-    },
-    {
-      "author": "Dubwise",
-      "name": "Dubs Mint Menus",
-      "steamId": "1446523594",
-      "version": "1.3.1704"
-    },
-    {
       "author": "Halituis Amaricanus",
       "name": "Dune Style Pack",
       "steamId": "2993301551",
@@ -409,6 +397,12 @@
       "name": "EBSG Framework",
       "steamId": "3112549163",
       "version": null
+    },
+    {
+      "author": "Vectorial1024",
+      "name": "Elite Bionics Framework",
+      "steamId": "1665403571",
+      "version": "6.0.12"
     },
     {
       "author": "Erin",
@@ -433,6 +427,12 @@
       "name": "Eventide Warcasket",
       "steamId": "3536153812",
       "version": "Update 2"
+    },
+    {
+      "author": "AobaKuma",
+      "name": "Exosuit Framework",
+      "steamId": "3352894993",
+      "version": null
     },
     {
       "author": "Keshash",
@@ -471,9 +471,9 @@
       "version": null
     },
     {
-      "author": "NicknameText",
-      "name": "Form and Function Hairstyle",
-      "steamId": "3785728415",
+      "author": "AOBA",
+      "name": "Fortified Features Framework",
+      "steamId": "3498575851",
       "version": null
     },
     {
@@ -496,12 +496,6 @@
     },
     {
       "author": "Gerrymon",
-      "name": "Gerrymon's Greekcore Style",
-      "steamId": "3666883698",
-      "version": null
-    },
-    {
-      "author": "Gerrymon",
       "name": "Gerrymon's Upscaled Vanilla Textures",
       "steamId": "3276562906",
       "version": null
@@ -517,12 +511,6 @@
       "name": "Goodbye Grav Noise",
       "steamId": "3604109442",
       "version": null
-    },
-    {
-      "author": "cocoapebbles",
-      "name": "GratefulRefugees",
-      "steamId": "3662641911",
-      "version": "1.1"
     },
     {
       "author": "Alphabeovarc.kotobike",
@@ -546,7 +534,13 @@
       "author": "Andreas Pardeike",
       "name": "Harmony",
       "steamId": "2009463077",
-      "version": "3.0.1.0"
+      "version": "3.0.4.0"
+    },
+    {
+      "author": "Sam Hunt",
+      "name": "Hemophage Warcasket",
+      "steamId": "3844425399",
+      "version": "1.1.0"
     },
     {
       "author": "Sovereign,  Elseud,  DetVisor,  Sandwish,  Alite",
@@ -633,9 +627,9 @@
       "version": null
     },
     {
-      "author": "turkler",
-      "name": "Mechanitor Encounters",
-      "steamId": "3417287863",
+      "author": "AM",
+      "name": "Mechanoid Hive Style",
+      "steamId": "3844916996",
       "version": null
     },
     {
@@ -672,6 +666,30 @@
       "author": "Sovereign, Elseud, DetVisor, Visandar, Alite",
       "name": "Nephilim Xenotype Reborn",
       "steamId": "3542508261",
+      "version": null
+    },
+    {
+      "author": "Andromeda",
+      "name": "Nice Bill Tab",
+      "steamId": "3520130671",
+      "version": null
+    },
+    {
+      "author": "Andromeda",
+      "name": "Nice Health Tab",
+      "steamId": "3328729902",
+      "version": null
+    },
+    {
+      "author": "Andromeda",
+      "name": "Nice Inventory Tab",
+      "steamId": "3609897594",
+      "version": null
+    },
+    {
+      "author": "Andromeda",
+      "name": "Nice Plants Menu",
+      "steamId": "3685058533",
       "version": null
     },
     {
@@ -717,6 +735,12 @@
       "version": null
     },
     {
+      "author": "Lored",
+      "name": "Obsidia Expansion - Tailborne Xenotype",
+      "steamId": "3511930980",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Odyssey",
       "steamId": null,
@@ -729,9 +753,21 @@
       "version": null
     },
     {
+      "author": "Sam Hunt",
+      "name": "Overlord Warcasket",
+      "steamId": "3841078351",
+      "version": "1.2.0"
+    },
+    {
       "author": "Peppsen",
       "name": "P-Music",
       "steamId": "725130005",
+      "version": null
+    },
+    {
+      "author": "AobaKuma",
+      "name": "P–5000 Powered Work Loader",
+      "steamId": "3555609932",
       "version": null
     },
     {
@@ -777,12 +813,6 @@
       "version": null
     },
     {
-      "author": "LightThief",
-      "name": "Prisoners Can Betray",
-      "steamId": "3654068121",
-      "version": "2.0"
-    },
-    {
       "author": "iamrespawn",
       "name": "Prosthetic No Missing Body Parts (Continued)",
       "steamId": "2739055353",
@@ -801,22 +831,10 @@
       "version": null
     },
     {
-      "author": "Pumpkinlass",
-      "name": "Pumpkinlass Visible Pants Retexture",
-      "steamId": "3772689105",
-      "version": null
-    },
-    {
       "author": "SirMashedPotato",
       "name": "Questing Meme",
       "steamId": "2826539854",
       "version": "1.0.8"
-    },
-    {
-      "author": "Fuglypump",
-      "name": "Rabbit of Caerbannog Incident (Continued)",
-      "steamId": "2361380276",
-      "version": "1.7.0"
     },
     {
       "author": "LVLVbNH",
@@ -834,13 +852,7 @@
       "author": "Andreas Pardeike",
       "name": "Range Finder",
       "steamId": "1332119637",
-      "version": "2.6.1.0"
-    },
-    {
-      "author": "Helixien,  Oracle of Thessia",
-      "name": "ReBuild: Doors and Corners",
-      "steamId": "3262718980",
-      "version": "1.5-Miller-rev2"
+      "version": "2.6.2.0"
     },
     {
       "author": "Reel",
@@ -852,13 +864,7 @@
       "author": "Mlie",
       "name": "Relevant Stats In Description",
       "steamId": "2692669482",
-      "version": "1.6.5"
-    },
-    {
-      "author": "frbyyy",
-      "name": "Remember Me?",
-      "steamId": "3825534021",
-      "version": "1.1.0"
+      "version": "1.7.0"
     },
     {
       "author": "Red Hawkfield",
@@ -891,46 +897,10 @@
       "version": null
     },
     {
-      "author": "Beodyn",
-      "name": "Rim-Effect Renegade Vehicles: Mako (Continued)",
-      "steamId": "3528141775",
-      "version": "1.4"
-    },
-    {
-      "author": "Team Rim-Effect",
-      "name": "Rim-Effect Renegade: Asari and Reapers",
-      "steamId": "3473370728",
+      "author": "NicknameText",
+      "name": "RimAesthetics: Form and Function",
+      "steamId": "3785728415",
       "version": null
-    },
-    {
-      "author": "Team Rim-Effect",
-      "name": "Rim-Effect Renegade: Core",
-      "steamId": "3473370247",
-      "version": null
-    },
-    {
-      "author": "Team Rim-Effect",
-      "name": "Rim-Effect Renegade: Drell",
-      "steamId": "3473371103",
-      "version": null
-    },
-    {
-      "author": "Team Rim-Effect",
-      "name": "Rim-Effect Renegade: Extended Cut",
-      "steamId": "3473382290",
-      "version": null
-    },
-    {
-      "author": "Team Rim-Effect",
-      "name": "Rim-Effect Renegade: N7",
-      "steamId": "3473371554",
-      "version": null
-    },
-    {
-      "author": "Beodyn",
-      "name": "Rim-Effect Vehicles: Kodiak - Element Zero Edition",
-      "steamId": "3530563929",
-      "version": "1.2"
     },
     {
       "author": "Airo",
@@ -958,14 +928,56 @@
     },
     {
       "author": "rooki1",
+      "name": "Rimsenal - Augmented Vanilla Pack",
+      "steamId": "849231601",
+      "version": null
+    },
+    {
+      "author": "rooki1",
       "name": "Rimsenal - Hair pack",
       "steamId": "725949967",
+      "version": null
+    },
+    {
+      "author": "CeroForGrill",
+      "name": "Rimsenal - Plants Pack",
+      "steamId": "3842797428",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal - Security Pack",
+      "steamId": "736139206",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal Faction Pack - Federation",
+      "steamId": "736172213",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal Faction Pack - Feral",
+      "steamId": "736207111",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal Faction Pack - Spacer",
+      "steamId": "3086137468",
       "version": null
     },
     {
       "author": "Neronix17",
       "name": "Rimsenal Hair Retextured",
       "steamId": "2747368450",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal Style Pack - Urbworld",
+      "steamId": "2908039338",
       "version": null
     },
     {
@@ -990,6 +1002,12 @@
       "author": "CeroForGrill",
       "name": "Rimsenal Xenotype Pack - Zohar",
       "steamId": "3504125251",
+      "version": null
+    },
+    {
+      "author": "rooki1",
+      "name": "Rimsenal: Murder diversified",
+      "steamId": "725947920",
       "version": null
     },
     {
@@ -1044,18 +1062,6 @@
       "author": "SGG1",
       "name": "SGG1's Retexture : Revia Race",
       "steamId": "3142300372",
-      "version": null
-    },
-    {
-      "author": "chibiterrorbite",
-      "name": "Ship HoloAI",
-      "steamId": "3769223180",
-      "version": null
-    },
-    {
-      "author": "Lin",
-      "name": "Simple Balaclava",
-      "steamId": "3831589061",
       "version": null
     },
     {
@@ -1119,6 +1125,12 @@
       "version": null
     },
     {
+      "author": "ifchen0",
+      "name": "Squash + Fixes for Yayo's Animation",
+      "steamId": "3813339062",
+      "version": null
+    },
+    {
       "author": "Sovereign",
       "name": "Starlet Xenotype",
       "steamId": "3817723239",
@@ -1128,12 +1140,6 @@
       "author": "樱景琳",
       "name": "Story Music Expanded",
       "steamId": "3234584385",
-      "version": null
-    },
-    {
-      "author": "Neronix17",
-      "name": "Tabula Rasa",
-      "steamId": "1660622094",
       "version": null
     },
     {
@@ -1161,6 +1167,60 @@
       "version": null
     },
     {
+      "author": "AobaKuma, Bread Mo, Bill Doors, KV4EX, Mortis",
+      "name": "The Dead Man's Switch",
+      "steamId": "3819799478",
+      "version": "2.0.5"
+    },
+    {
+      "author": "AobaKuma",
+      "name": "The Dead Man's Switch - AncientCorps",
+      "steamId": "3469398006",
+      "version": "2.0.0"
+    },
+    {
+      "author": "AobaKuma, Bread Mo, GoGaTio, Mortis",
+      "name": "The Dead Man's Switch - Expedition",
+      "steamId": "3689879335",
+      "version": "0.7"
+    },
+    {
+      "author": "AobaKuma",
+      "name": "The Dead Man's Switch - MobileDragoon",
+      "steamId": "3377130226",
+      "version": null
+    },
+    {
+      "author": "Amiti",
+      "name": "The Dead Man's Switch - MobileDragoon - Pirate Exosuits",
+      "steamId": "3699028649",
+      "version": null
+    },
+    {
+      "author": "AobaKuma",
+      "name": "The Dead Man's Switch - Motorized",
+      "steamId": "3288321439",
+      "version": null
+    },
+    {
+      "author": "AobaKuma",
+      "name": "The Dead Man's Switch - Synthetic",
+      "steamId": "3374615241",
+      "version": null
+    },
+    {
+      "author": "Cephalopod",
+      "name": "The Dead Man's Switch - Synthriada",
+      "steamId": "3835512735",
+      "version": null
+    },
+    {
+      "author": "AobaKuma , Bill Doors,  KV4EX",
+      "name": "The Dead Man's Switch - Taktikmagier",
+      "steamId": "3826500999",
+      "version": null
+    },
+    {
       "author": "Addie",
       "name": "The Gilded Spiral - Brimstone Angels",
       "steamId": "3809847238",
@@ -1185,21 +1245,9 @@
       "version": null
     },
     {
-      "author": "astryl",
-      "name": "True RPG Inventory",
-      "steamId": "3744201621",
-      "version": null
-    },
-    {
       "author": "MrKociak",
       "name": "Tunnelers ARE deep drills",
       "steamId": "3521193199",
-      "version": null
-    },
-    {
-      "author": "jaeger972",
-      "name": "Turret Performance Tweaks",
-      "steamId": "3621644930",
       "version": null
     },
     {
@@ -1212,7 +1260,7 @@
       "author": "Sam Hunt",
       "name": "Unique Melee Weapons",
       "steamId": "3776637622",
-      "version": "1.5.1"
+      "version": "1.6.1"
     },
     {
       "author": "_baseplate",
@@ -1914,7 +1962,7 @@
       "author": "Smash Phil",
       "name": "Vehicle Framework",
       "steamId": "3014915404",
-      "version": "1.6.2144"
+      "version": "1.7.2537 rev31438"
     },
     {
       "author": "dmp☆",
@@ -1932,12 +1980,6 @@
       "author": "Stagz",
       "name": "VSIE - Rational Trait Development",
       "steamId": "2916405546",
-      "version": null
-    },
-    {
-      "author": "Sl4vP0weR",
-      "name": "We Are United",
-      "steamId": "3030804445",
       "version": null
     },
     {
